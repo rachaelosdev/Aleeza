@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798064828|3027784681';
+const CACHE_VERSION = '1798065207|3406721272';
 /** @type {string} */
 const CACHE_PREFIX = 'Aleeza_Game-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
